@@ -1,0 +1,11 @@
+As a user I can list all the restaurants X
+As a user I can see one restaurant's details 
+As a user I can add a restaurant
+
+
+Flow
+
+- schema design
+- make a migration to create table
+- migrate (rake db:migrate)
+- model
